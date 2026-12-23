@@ -1,0 +1,3 @@
+.concept{background:#fff;color:#14282d;font:15px/1.4 system-ui,sans-serif;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;border-bottom:1px solid #c9d5d7}
+.concept b{font-weight:700}.concept a{color:#0b5563;font-weight:600}.concept .back{margin-left:auto}
+@media(max-width:600px){.concept .back{margin-left:0}}
